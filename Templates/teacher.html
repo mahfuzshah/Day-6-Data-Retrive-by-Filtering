@@ -1,0 +1,78 @@
+{% extends 'base.html' %}
+
+{% block body %}
+
+<h1>A Teacher Table who from Chittagong</h1>
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Subject</th>
+    <th>District</th>
+    <th>Salary</th>
+    <th>JoiningDate</th>
+    <th>Email</th>
+  </tr>
+
+  {% for row in teachers2 %}
+  <tr>
+    <td>{{row.Name}}</td>
+    <td>{{row.Subject}}</td>
+    <td>{{row.District}}</td>
+    <td>{{row.Salary}}</td>
+    <td>{{row.JoiningDate}}</td>
+    <td>{{row.Email}}</td>
+  </tr>
+  {% endfor %}
+</table>
+<br><br>
+
+<h1>A Teacher Table whose Salary Above 50000</h1>
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Subject</th>
+    <th>District</th>
+    <th>Salary</th>
+    <th>JoiningDate</th>
+    <th>Email</th>
+  </tr>
+
+  {% for row in teachers3 %}
+  <tr>
+    <td>{{row.Name}}</td>
+    <td>{{row.Subject}}</td>
+    <td>{{row.District}}</td>
+    <td>{{row.Salary}}</td>
+    <td>{{row.JoiningDate}}</td>
+    <td>{{row.Email}}</td>
+  </tr>
+  {% endfor %}
+</table>
+<br><br>
+
+
+<h1>A Teacher Table whose Subject is Mathematics</h1>
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Subject</th>
+    <th>District</th>
+    <th>Salary</th>
+    <th>JoiningDate</th>
+    <th>Email</th>
+  </tr>
+
+  {% for row in teachers4 %}
+  <tr>
+    <td>{{row.Name}}</td>
+    <td>{{row.Subject}}</td>
+    <td>{{row.District}}</td>
+    <td>{{row.Salary}}</td>
+    <td>{{row.JoiningDate}}</td>
+    <td>{{row.Email}}</td>
+  </tr>
+  {% endfor %}
+</table>
+<br><br>
+
+{% endblock body %}

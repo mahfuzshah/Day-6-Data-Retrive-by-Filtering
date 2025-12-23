@@ -1,0 +1,78 @@
+{% extends 'base.html' %}
+
+{% block body %}
+
+<h1>A Product Table Price above $100</h1>
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Price</th>
+    <th>Category</th>
+    <th>Stock</th>
+    <th>Brand</th>
+    <th>AddedDate</th>
+  </tr>
+
+  {% for row in products2 %}
+  <tr>
+    <td>{{row.Name}}</td>
+    <td>${{row.Price}}</td>
+    <td>{{row.Category}}</td>
+    <td>{{row.Stock}}</td>
+    <td>{{row.Brand}}</td>
+    <td>{{row.AddedDate}}</td>
+  </tr>
+  {% endfor %}
+</table>
+<br><br>
+
+<h1>A Product Table Electronics Category</h1>
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Price</th>
+    <th>Category</th>
+    <th>Stock</th>
+    <th>Brand</th>
+    <th>AddedDate</th>
+  </tr>
+
+  {% for row in products3 %}
+  <tr>
+    <td>{{row.Name}}</td>
+    <td>${{row.Price}}</td>
+    <td>{{row.Category}}</td>
+    <td>{{row.Stock}}</td>
+    <td>{{row.Brand}}</td>
+    <td>{{row.AddedDate}}</td>
+  </tr>
+  {% endfor %}
+</table>
+<br><br>
+
+<h1>A Product Table Stock Less than 10</h1>
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Price</th>
+    <th>Category</th>
+    <th>Stock</th>
+    <th>Brand</th>
+    <th>AddedDate</th>
+  </tr>
+
+  {% for row in products4 %}
+  <tr>
+    <td>{{row.Name}}</td>
+    <td>${{row.Price}}</td>
+    <td>{{row.Category}}</td>
+    <td>{{row.Stock}}</td>
+    <td>{{row.Brand}}</td>
+    <td>{{row.AddedDate}}</td>
+  </tr>
+  {% endfor %}
+</table>
+<br><br>
+
+
+{% endblock body %}

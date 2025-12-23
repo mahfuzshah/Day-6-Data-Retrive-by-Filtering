@@ -1,0 +1,86 @@
+{% extends 'base.html' %}
+
+{% block body %}
+
+<h1>A Student Table</h1>
+<form action="" method="get">
+  <label for="">Select Department</label>
+  <select name="" id="">
+    <option value=""></option>
+  </select>
+
+</form>
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Department</th>
+    <th>Email</th>
+    <th>Gpa</th>
+    <th>AdmissionDate</th>
+  </tr>
+
+  {% for row in students_data %}
+  <tr>
+    <td>{{row.Name}}</td>
+    <td>{{row.Age}}</td>
+    <td>{{row.Department}}</td>
+    <td>{{row.Email}}</td>
+    <td>{{row.Gpa}}</td>
+    <td>{{row.AdmissionDate}}</td>
+  </tr>
+  {% endfor %}
+
+</table>
+<br><br>
+
+<h1>A Teacher Table</h1>
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Subject</th>
+    <th>District</th>
+    <th>Salary</th>
+    <th>JoiningDate</th>
+    <th>Email</th>
+  </tr>
+
+  {% for row in teachers_data %}
+  <tr>
+    <td>{{row.Name}}</td>
+    <td>{{row.Subject}}</td>
+    <td>{{row.District}}</td>
+    <td>{{row.Salary}}</td>
+    <td>{{row.JoiningDate}}</td>
+    <td>{{row.Email}}</td>
+  </tr>
+  {% endfor %}
+
+</table>
+<br><br>
+
+<h1>A Product Table</h1>
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Price</th>
+    <th>Category</th>
+    <th>Stock</th>
+    <th>Brand</th>
+    <th>AddedDate</th>
+  </tr>
+
+  {% for row in products_data %}
+  <tr>
+    <td>{{row.Name}}</td>
+    <td>{{row.Price}}</td>
+    <td>{{row.Category}}</td>
+    <td>{{row.Stock}}</td>
+    <td>{{row.Brand}}</td>
+    <td>{{row.AddedDate}}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+
+{% endblock body %}

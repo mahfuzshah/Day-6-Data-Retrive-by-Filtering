@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block body %}
+
+<h1>A Student Table When Age is Greater Than 18</h1>
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Department</th>
+    <th>Email</th>
+    <th>Gpa</th>
+    <th>AdmissionDate</th>
+  </tr>
+
+  {% for row in students2 %}
+  <tr>
+    <td>{{row.Name}}</td>
+    <td>{{row.Age}}</td>
+    <td>{{row.Department}}</td>
+    <td>{{row.Email}}</td>
+    <td>{{row.Gpa}}</td>
+    <td>{{row.AdmissionDate}}</td>
+  </tr>
+  {% endfor %}
+</table>
+<br><br>
+
+<h1>A Student Table for CSE Department</h1>
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Department</th>
+    <th>Email</th>
+    <th>Gpa</th>
+    <th>AdmissionDate</th>
+  </tr>
+
+  {% for row in students3 %}
+  <tr>
+    <td>{{row.Name}}</td>
+    <td>{{row.Age}}</td>
+    <td>{{row.Department}}</td>
+    <td>{{row.Email}}</td>
+    <td>{{row.Gpa}}</td>
+    <td>{{row.AdmissionDate}}</td>
+  </tr>
+  {% endfor %}
+</table>
+<br><br>
+
+
+{% endblock body %}
